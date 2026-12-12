@@ -6,4 +6,4 @@
 
 - **Data Collection:** This application does not collect, store, or transmit user data to any external servers. All authentication tokens and file transfers stay locally on the owner's device and communicate directly with Google's official APIs.
 - **Data Sharing:** No data is shared with, sold to, or accessible by third parties.
-- **Contact:** For any questions, contact `your-email@gmail.com`.
+- **Contact:** For any questions, contact `amritpal.singh162009@gmail.com`.
